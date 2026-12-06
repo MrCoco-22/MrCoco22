@@ -1,0 +1,1828 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Bebas Neue", sans-serif, "Oswald", sans-serif, "JetBrains Mono", monospace;
+}
+
+body { 
+
+    line-height: 1.0;
+
+}
+/* PORTADA MENU */
+
+header{ /* Portada */
+    box-shadow: 0 2px 5x rgba(0, 0, 0, 0.1); 
+    border: 2rem;
+    padding-top: 1rem;
+    min-height: 110vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.259),rgba(0, 0, 0, 0.259)), url('../assets/img/Portada.png');
+    background-size: cover;
+    background-position: center;
+    color: azure;;
+    padding: 0 2rem;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+#sub-menu{
+    box-shadow: 0 2px 5x rgba(0, 0, 0, 0.1); 
+    border: 2rem;
+    padding-top: 1rem;
+    min-height: 110vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.259),rgba(0, 0, 0, 0.259)), url('../assets/img/Portada.png');
+    background-size: cover;
+    background-position: center;
+    color: azure;;
+    padding: 0 2rem;
+    font-family: "Bebas Neue", sans-serif;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items:center ;
+    padding: 1rem 2rem;
+    max-width: 120000px;
+    margin: 0 auto;
+}
+
+.Subtitulo1{
+    padding: 0 25rem;
+    font-style: italic;
+    min-height: 2vh;
+    font-size: 50px;    
+    font-family: "Oswald", sans-serif;
+    font-variant: small-caps;
+}
+
+.Titulo1{
+    padding: 0 10rem;
+    font-weight: bold;
+    font-size:250px;
+    color: azure;;
+}
+
+.slogan{
+    padding: 0 10rem;
+    font-style: italic;
+    font-size: 50px;
+    font-family: "Oswald", sans-serif;
+    font-variant:small-caps;
+    min-height: 2vh;
+}
+
+.nav-links{
+    padding: 0 20rem;
+    min-height: 60vh;
+    font-size: 50px;
+}
+.menulista{
+    list-style: none;
+    min-height: 40vh;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    
+
+}
+
+.menulista a{
+    text-decoration: none;
+    font-family: "Oswald", sans-serif;
+    font-variant: normal;
+    font-size: 50px;
+    color: azure;
+    font-variant: small-caps;
+    font-style: italic;
+    font-weight: normal;
+}
+
+/* PORTADA SUBMENU */
+
+#sub-menu{
+    box-shadow: 0 2px 5x rgba(0, 0, 0, 0.1); 
+    border: 2rem;
+    padding-top: 1rem;
+    min-height: 110vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.259),rgba(0, 0, 0, 0.259)), url('../assets/img/BG.png');
+    background-size: cover;
+    background-position: center;
+    color: azure;;
+    padding: 0 2rem;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.Sub-Titulo1{
+    padding: 0 10rem;
+    margin: 0 2rem;
+    font-style: italic;
+    min-height: 2vh;
+    font-size: 200px;    
+    font-family: "Oswald", sans-serif;
+    font-variant: small-caps;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items:center ;
+    padding: 1rem 2rem;
+    max-width: 120000px;
+    margin: 0 auto;
+}
+
+.Subnav-links{
+    padding: 0 20rem;
+    min-height: 60vh;
+    font-size: 50px;
+}
+.Submenu-lista{
+    list-style: none;
+    min-height: 40vh;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    
+
+}
+
+.Submenu-lista a{
+    text-decoration: none;
+    font-family: "Oswald", sans-serif;
+    font-variant: normal;
+    font-size: 50px;
+    color: azure;
+    font-variant: small-caps;
+    font-style: italic;
+    font-weight: normal;
+}
+
+
+/* PORTADA SOBRE MI */
+
+#About{
+    padding-top: 2rem;
+    min-height: 150vh;
+    background: linear-gradient(rgba(0, 0, 0, 0),rgba(0, 0, 0, 0)), url('../assets/img/Bio.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content:flex-start;
+    align-items: flex-start;
+    font-size: 30px;
+    color: azure;
+    padding: 0 5rem;
+   
+}
+
+#About h1{
+    font-size: 150px;
+    padding-top: 4rem;
+    min-height: 35vh;
+}
+
+
+#About h3{ 
+    font-family:"Oswald", sans-serif;
+    font-style: italic;
+    font-size: 45px;
+    font-variant: small-caps;
+    padding: 0 5rem; 
+    margin-top: 10rem;
+}
+
+#About p{
+    font-family:"Economica", sans-serif;
+    font-style: italic;
+    font-size: 45px;
+    padding: 0 1rem;
+    margin-top: 5rem;
+    max-width: 90vh;
+}
+
+/* PORTADA 2D*/
+
+#portada,
+.portfolio-cover{
+    width: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0),rgba(0, 0, 0, 0)), url('../assets/img/Portadas/Portada2D.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 0 2rem;
+    min-height: 120vh;
+}
+
+#character-design #portada .Sub-titulo,
+.portfolio-cover .Sub-titulo{
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 25px;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 0;
+    padding: 1.5rem 2rem 3rem;
+}
+
+.portafolio-titulo{
+    padding-top: 25rem;
+}
+
+.portafolio-titulo h1{
+    padding-top: 25rem;
+    font-size: 70px;
+}
+
+ /* ESTILO PARA EL APARTADO PORTAFOLIO 2D */
+ 
+#Portafolio2D{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 70px;
+    min-height: 40vh;
+    background: linear-gradient(rgb(0, 0, 0),rgb(0, 0, 0));
+    color: azure;
+    
+}
+
+#Portafolio2D h2{ /* Illustration titulo*/
+    font-size: 60px;
+    font-style: italic;
+    padding-top: 4rem;
+}
+
+#Portafolio2D h4{ /* Titulo del dibujo1*/
+    min-height: 5vh;
+    padding-top: 1rem;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 50px;
+}
+
+#Portafolio2D p{ /*Descripción de dibujo1*/
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 25px;
+    font-optical-sizing: auto;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 0px;
+    padding: 1.5rem 2rem 3rem 2rem;
+}
+
+.Portafolio-card {
+    border-radius: 20px; /* Un valor más moderado como 20px o 25px luce mucho más profesional */
+    overflow: hidden;
+    }
+
+#Portafolio2D img{
+    display: block;
+    width: 60%;
+    height: auto;
+    margin: 0 auto 20px auto;
+    border-radius: 30px;
+}
+
+/* PORTADA DE fotos */
+
+#FotosPortafolio{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 70px;
+    min-height: 40vh;
+    background: linear-gradient(rgb(0, 0, 0), rgb(0, 0, 0));
+    color: azure; 
+}
+
+#FotosPortafolio p{
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 25px;
+    font-optical-sizing: auto;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 0px;
+    padding: 1.5rem 2rem 3rem 2rem;
+}
+
+#FotosPortafolio h2{
+    font-size: 60px;
+    font-style: italic;
+    padding: 4rem 2rem 3rem;
+}
+
+#FotosPortafolio h4{
+    min-height: 5vh;
+    padding-top: 1rem;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 50px;
+}
+
+#fotos{
+    width: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)), url(../assets/img/Portadas/FotoPortada.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 0 2rem;
+    min-height: 120vh;
+}
+
+#FotosPortafolio img{
+    display: block;
+    width: 55%;
+    height: auto;
+    margin: 0 auto 20px auto;
+    border-radius: 30px;
+}
+
+/* PORTADA DE LOGOS */
+
+#logosPortafolio{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 70px;
+    min-height: 40vh;
+    background: linear-gradient(rgb(0, 0, 0), rgb(0, 0, 0));
+    color: azure; 
+}
+
+#logosPortafolio p{
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 25px;
+    font-optical-sizing: auto;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 0px;
+    padding: 1.5rem 2rem 3rem 2rem;
+}
+
+#logosPortafolio h2{
+    font-size: 60px;
+    font-style: italic;
+    padding: 4rem 2rem 3rem;
+}
+
+#FotosPortafolio h4{
+    min-height: 5vh;
+    padding-top: 1rem;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 50px;
+}
+
+#logos{
+    width: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)), url(../assets/img/Portadas/logo.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 0 2rem;
+    min-height: 120vh;
+}
+
+#logosPortafolio img{
+    display: block;
+    width: 55%;
+    height: auto;
+    margin: 0 auto 20px auto;
+    border-radius: 30px;
+}
+
+
+/* PORTADA DE PROS AND ENVIRONMENTS */
+
+#Props{
+    width: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0),rgba(0, 0, 0, 0)), url('../assets/img/Portadas/Props.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 0 2rem;
+    min-height: 120vh;  
+}
+
+#Props p{
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 25px;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 0px;
+    padding: 1.5rem 2rem 3rem 2rem;
+}
+
+#Props img{
+    display: block;
+    width: 65%;
+    height: auto;
+    margin: 0 auto 20px auto;
+    border-radius: 30px;
+}
+
+/* PORTADA DE DISEÑOS */
+
+#character-design{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 70px;
+    min-height: 40vh;
+    background: linear-gradient(rgb(0, 0, 0), rgb(0, 0, 0));
+    color: azure; 
+}
+
+#character-design p{
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 25px;
+    font-optical-sizing: auto;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 0px;
+    padding: 1.5rem 2rem 3rem 2rem;
+}
+
+#character-design h2{
+    font-size: 60px;
+    font-style: italic;
+    padding: 4rem 2rem 3rem;
+}
+
+#character-design h4{
+    min-height: 5vh;
+    padding-top: 1rem;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 50px;
+}
+
+#Design{
+    width: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)), url(../assets/img/Portadas/Character.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 0 2rem;
+    min-height: 120vh;
+}
+
+#character-design img{
+    display: block;
+    width: 65%;
+    height: auto;
+    margin: 0 auto 20px auto;
+    border-radius: 30px;
+}
+
+
+
+/* PORTADA 3D*/
+
+#portada3D{
+    width: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0),rgba(0, 0, 0, 0)), url('../assets/img/Portadas/Portada3D.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 0 2rem;
+    min-height: 120vh;
+}
+
+.portafolio3d-titulo{
+    padding-top: 25rem;
+}
+
+ /* ESTILO PARA EL APARTADO PORTAFOLIO 3D */
+ 
+#Portafolio3D{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 70px;
+    min-height: 40vh;
+    background: linear-gradient(rgb(0, 0, 0),rgb(0, 0, 0));
+    color: azure;
+    
+}
+
+#Portafolio3D h2{ /* Illustration titulo*/
+    font-size: 60px;
+    font-style: italic;
+    padding: 4rem 2rem 3rem;
+}
+
+#Portafolio3D h4{ /* Titulo del dibujo1*/
+    min-height: 5vh;
+    padding-top: 1rem;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 50px;
+}
+
+#Portafolio3D p{ /*Descripción de dibujo1*/
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 25px;
+    font-optical-sizing: auto;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 0px;
+    padding: 1.5rem 2rem 3rem 2rem;
+}
+
+#Portafolio3D img{
+    display: block;
+    width: 65%;
+    height: auto;
+    margin: 0 auto 20px auto;
+    border-radius: 30px;
+}
+
+/* PORTADA PUBLICIDAD*/
+
+#Publicidad{
+    width: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0),rgba(0, 0, 0, 0)), url('../assets/img/Portadas/PortadaAE.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 0 2rem;
+    min-height: 120vh;
+}
+
+.publicidad-titulo{
+    padding-top: 25rem;
+}
+
+ /* ESTILO PARA EL APARTADO PUBLICIDAD */
+ 
+#Portafolio-Audiovisual{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 70px;
+    min-height: 40vh;
+    background: linear-gradient(rgb(0, 0, 0),rgb(0, 0, 0));
+    color: azure;
+    
+}
+
+#Portafolio-Audiovisual h2{
+    font-size: 60px;
+    font-style: italic;
+    padding-top: 4rem;
+    padding-bottom: 3rem;
+}
+
+#Portafolio-Audiovisual h4{ /* Titulo del dibujo1*/
+    min-height: 5vh;
+    padding-top: 1rem;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 50px;
+}
+
+#Portafolio-Audiovisual p{ /*Descripción de dibujo1*/
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 25px;
+    font-optical-sizing: auto;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 0px;
+    padding: 1rem 2rem 1rem 2rem;
+}
+
+/* PORTADA SERVICES*/
+
+#Service-card{
+    width: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0),rgba(0, 0, 0, 0)), url('../assets/img/Contenido/Submenu.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 0 2rem;
+    min-height: 120vh;
+}
+
+#Service-card p {
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 25px;
+    font-optical-sizing: auto;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 0px;
+    padding: 1.5rem 2rem 3rem 2rem;
+}
+
+.services-titulo{
+    padding-top: 25rem;
+}
+
+ /* ESTILO PARA EL APARTADO SERVICIOS */
+ 
+ #Service{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: "Bebas Neue", sans-serif;
+    flex-direction: column;
+    font-size: 70px;
+    padding-top: auto;
+    padding-bottom: 10rem;
+    min-height: 40vh;
+    background: linear-gradient(rgb(0, 0, 0), rgb(0, 0, 0));
+    color: azure;
+
+ }
+
+#Service h2{
+    font-size: 60px;
+    font-style: italic;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+#Service img{
+    display: block;
+    width: 50%;
+    height: auto;
+    margin: 0 auto 20px auto;
+    border-radius: 30px;
+}
+
+#datos{
+    display: flex;
+    column-gap: 50px;
+    justify-content: center;
+    background-color: #000000;
+    padding: 2rem 2rem 5rem;
+}
+
+.Datos-card {
+    background-color: #ffffff;
+    width: 200px;
+    min-height: 190px;
+    text-align: center;
+    border-radius: 0.375rem;
+    padding-top: 1.5rem;
+    text-decoration: none;
+    outline: none;
+    border: none;
+    cursor: pointer;
+    transition: transform .25s ease, box-shadow .25s ease, background-color .25s ease;
+}
+
+.Datos-card:hover,
+.Datos-card:focus-visible {
+    background-color: #f0e9e9;
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px #ff6666;
+}
+
+.Datos-card:hover i,
+.Datos-card:focus-visible i {
+    color: #ff6666;
+    transform: translateY(-4px);
+}
+
+.Datos-card:focus-visible {
+    outline: 2px solid #d7ff63;
+    outline-offset: 4px;
+}
+
+#datos h4{
+    color: rgb(0, 0, 0);
+}
+
+#datos p{
+    color: rgb(0, 0, 0);
+    margin: 1rem;
+}
+
+.Datos-card i{
+    font-size: 2.5rem;       /* Tamaño para los iconos */
+    color: #000000;         
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    transition: color .25s ease, transform .25s ease;
+}
+
+
+
+
+#return-menu,
+.return-menu{
+    background-color: #000000;
+    justify-content:space-around;
+    align-items: center;
+    display: flex;
+    padding: 5rem 7rem 2rem 7rem;
+    
+    
+}
+
+#return-menu i,
+.return-menu i{
+
+    color:#94a3b8;
+    font-size: 2.5rem;
+    display: block;     /* Hace que ocupe su propia línea */
+    margin-bottom: 8px; /* Espacio limpio entre la casita y el texto */
+    text-align: center;
+    transition: color .2s ease, transform .2s ease;
+}
+
+.return{
+    
+    font-size: 20px;
+    font-style: italic;
+    font-variant: small-caps;
+    color: rgb(117, 119, 120);
+    display: inline-block; /* Permite que respete el centrado de la sección */
+}
+
+.return a{
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none; /* Elimina el subrayado de los textos */
+    outline: none;         /* Elimina el borde de selección */
+    border: none;
+    color: #94a3b8;
+    transition: color .2s ease;
+}
+
+.return a:hover,
+.return a:focus-visible {
+    color: #f0eee9;
+}
+
+#return-menu .return a:hover i,
+#return-menu .return a:focus-visible i,
+.return-menu .return a:hover i,
+.return-menu .return a:focus-visible i {
+    color: #f0eee9;
+    transform: translateY(-4px);
+}
+
+.return a:focus-visible {
+    outline: 2px solid #d7ff63;
+    outline-offset: 4px;
+}
+
+/* VIDEO SECTION */
+
+/* Video1 */
+
+.Edit1{
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 1.5rem;
+    border-radius: 20px;   
+}
+
+.Edit1 video{
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover; /* Hace que una imagen o video remplazado cubra por completo el espacio y manteniendo su proporción original */
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.Edit1 p{
+    font-family: "Roboto Condensed", sans-serif;
+    font-optical-sizing: auto;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 0px;
+    padding: 1.5rem 2rem 3rem 2rem;
+}
+
+/* Video2 */
+
+.Edit2{
+    width: 100%;
+    max-width: 3000px;
+    margin: auto;
+    padding: 1.5rem;
+    border-radius: 20px;   
+}
+
+.Edit2 video{
+    width: auto;
+    max-width: 100%;       /* O 100% en celular */
+    max-height: 600px;    /* Evita que el video vertical se haga gigante hacia abajo */
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 1rem auto; /* El "auto" a los lados es lo que lo centra */
+}
+
+
+/* Video 3 */
+
+.Edit3{
+    width: 100%;
+    max-width: 3000px;
+    margin: auto;
+    padding: 1.5rem;
+    border-radius: 20px;   
+}
+
+.Edit3 video{
+    width: auto;
+    max-width: 100%;       /* O 100% en celular */
+    max-height: 600px;    /* Evita que el video vertical se haga gigante hacia abajo */
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 1rem auto; /* El "auto" a los lados es lo que lo centra */
+}
+
+
+/* SECCIÓN DE MEJOR COMUNICACIÓN*/
+
+ #contacto{
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.5) 75%, #000 100%), url('../assets/img/Contact/BG2.png');
+    color: azure;
+    padding: 10rem 0rem;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-size: cover;
+ }
+
+ #contacto h2{
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 60px;
+ }
+
+ form{
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction:column;
+    gap: 1rem;
+ }
+
+ input, textarea{
+    padding: 1.25rem 2rem;
+    border: none;
+    border-radius: 0.375rem;
+ }
+
+ textarea{
+    height: 150px;
+    resize: vertical;
+ }
+
+ form button{
+    background-color: #548eda;
+    color: #fff;
+    border: none;
+    padding: 1.25rem 2rem;
+    border-radius: 0.375rem;
+    cursor: pointer;
+ }
+
+ form button:hover{
+    background-color: #558985;
+ }
+
+ footer{
+    background-color:black;
+    color: #757779d4;
+    text-align: center;
+    padding: 5rem;
+    font-size: 22px;
+    font-style: italic;
+    font-variant: small-caps;
+ }
+
+ /* Indicador de Selección (el iconito) */
+ .Menu-item{
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #94a3b8;
+    cursor: pointer;
+    padding: 0.4rem 1.2rem;
+    border-radius: 4px;
+    transition: all 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    text-decoration: none;
+ }
+ 
+ .Menu-item::before{
+    content: '';
+    position: absolute;
+    left: -8px;
+    top: 50%;
+    transform: translateY(-50%) scale(0);
+    width: 8px;
+    height: 60px; /* va a ocupar el 60% el rectangulo vertical*/
+    background-color: #e63950; /* Color rojo directo*/
+    box-shadow: 0 0 8px #e63950; /* brillo del color rojo*/
+    transition: transform 0.2s ease, left 0.2s ease;
+    border-radius: 2px;
+}
+
+.Menu-item:hover, .Menu-item.active { /* 1. Estado al pasar el cursor o estar activo (Afecta al texto y fondo del botón) */
+    color: #ffffff;
+    transform: translateX(15px);
+    background: rgba(230, 57, 80, 0.35);
+    box-shadow: -4px 0 0 var(--accent-red), inset 0 0 15px rgba(230, 57, 80, 0.2);
+    border-radius: 8px; /* Redondea un poco las esquinas del bloque principal */
+    }
+
+.Menu-item:hover::before,.Menu-item.active::before{
+        transform: translateY(-50%) scale(1); /*Expandira el indicador a su tamaño real*/
+        left: -2px;
+    }
+
+/* ================= PANTALLA DE CARGA (LOADER) MENU ================= */
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: linear-gradient(rgba(0, 0, 0, 0),rgba(0, 0, 0, 0)), url('../assets/img/carga/pantalla1.png'); /* Fondo lima del ejemplo (o usa #0a0e1a para fondo oscuro) */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 0 2rem;
+  color: #ffffff;      /* Color de texto (o usa #ffffff si pones fondo oscuro) */
+  display: grid;
+  place-items: center;
+  font-family: sans-serif;
+}
+
+.loader__count {
+  font-size: clamp(56px, 12vw, 160px);
+  font-weight: 700;
+  letter-spacing: -0.05em;
+  line-height: 1;
+}
+
+.loader__word {
+  position: absolute;
+  bottom: 24px;
+  left: 24px;
+  font-size: 12px;
+  letter-spacing: 0.3em;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-family: "Oswald", sans-serif;
+}
+
+.loader__bar {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 10px;
+  width: 100%;
+  background: #f82c44; /* Color de la barra inferior (o #e63950 si usas fondo oscuro) */
+  transform-origin: left;
+  transform: scaleX(0);
+  box-shadow: 
+    0 0 8px #ff6b7d,
+    0 0 20px #f82c44,
+    0 -4px 35px rgba(248, 44, 68, 0.8);
+}
+
+/* ================= PANTALLA DE CARGA (LOADER) ABOUT ================= */
+.loader2 {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: linear-gradient(rgba(0, 0, 0, 0),rgba(0, 0, 0, 0)), url('../assets/img/carga/pantalla2.png'); /* Fondo lima del ejemplo (o usa #0a0e1a para fondo oscuro) */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 0 2rem;
+  color: #ffffff;      /* Color de texto (o usa #ffffff si pones fondo oscuro) */
+  display: grid;
+  place-items: center;
+  font-family: sans-serif;
+}
+
+.loader__count {
+  font-size: clamp(56px, 12vw, 160px);
+  font-weight: 700;
+  letter-spacing: -0.05em;
+  line-height: 1;
+}
+
+.loader__word {
+  position: absolute;
+  bottom: 24px;
+  left: 24px;
+  font-size: 12px;
+  letter-spacing: 0.3em;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-family: "Oswald", sans-serif;
+}
+
+.loader__bar {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 10px;
+  width: 100%;
+  background: #f82c44; /* Color de la barra inferior (o #e63950 si usas fondo oscuro) */
+  transform-origin: left;
+  transform: scaleX(0);
+  box-shadow: 
+    0 0 8px #ff6b7d,
+    0 0 20px #f82c44,
+    0 -4px 35px rgba(248, 44, 68, 0.8);
+}
+
+/* ================= PANTALLA DE CARGA (LOADER) SUB-MENU ================= */
+.loader3 {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: linear-gradient(rgba(0, 0, 0, 0),rgba(0, 0, 0, 0)), url('../assets/img/carga/pantalla3.png'); /* Fondo lima del ejemplo (o usa #0a0e1a para fondo oscuro) */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 0 2rem;
+  color: #ffffff;      /* Color de texto (o usa #ffffff si pones fondo oscuro) */
+  display: grid;
+  place-items: center;
+  font-family: sans-serif;
+  box-shadow: 
+    0 0 8px #ff6b7d,
+    0 0 20px #f82c44,
+    0 -4px 35px rgba(248, 44, 68, 0.8);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loader,
+  .loader2 {
+    display: none;
+  }
+} 
+
+ /* RESPONSIVE ADAPTATIVE */
+
+@media screen and (max-width: 1280px){  
+    
+    #About{
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        background-position: center top;
+    }
+    
+    #About h2{
+        padding-top: 2rem;
+        font-size: 33px;
+    }
+
+    #About p{
+        margin-top: 90px;
+        padding-right: 11rem;
+        text-align: justify;
+        font-size: 40px;
+    }
+
+}
+
+@media screen and (max-width: 1114px){
+
+/* MENU */
+
+.Subtitulo1 {
+    padding: 0 10rem;
+    min-height: 2vh;
+    font-size: 43px;
+}
+
+.Titulo1 {
+    padding: 27px 0rem;
+    font-size: 179px;
+}
+
+.slogan {
+    padding: 0 1rem;
+    font-size: 33px;
+
+}
+
+.nav-links {
+    padding: 0px 4rem;
+    min-height: 60vh;
+    font-size: 50px;
+}
+
+/* SECCIÓN SUB MENU*/
+
+.Sub-Titulo1 {
+    padding: 27px 0rem;
+    font-size: 126px;
+}
+
+.Subnav-links {
+    padding: 0px 2rem;
+    min-height: 60vh;
+    font-size: 50px;
+}
+
+/*SECCIÓN SOBRE MI */
+
+    #About{
+        padding: 0 2rem;
+    }
+
+    #About h2{
+        padding-top: 2rem;
+        font-size: 25px;
+    }
+
+    #About h3{
+        margin-top: 6rem;
+    }
+    
+    #About p{
+        margin-top: 76px;
+        padding-right: 8rem;
+        text-align: justify;
+        font-size: 33px;
+    }
+
+}
+@media screen and (max-width: 900px) {
+
+/* PORTADA SECTION */
+
+.SecciónPrincipal {
+    width: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0),rgba(0, 0, 0, 0)), url('../assets/img/pantallas/TabletaMenu.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 0 2rem;
+    min-height: 120vh;
+}
+
+.Subtitulo1 {
+    font-size: 33px;
+    padding-bottom: 2px;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.Titulo1 {
+    padding-bottom: 2px;
+    margin-bottom: 4rem;
+    min-height: 15vh;
+    font-size: 9rem;
+    text-align: center;
+}
+
+.slogan {
+    padding-top: 0;
+    margin-bottom: 5rem;
+    font-size: 33px;
+    text-align: center;
+}
+
+.nav-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 99%;
+    padding-bottom: 24rem;
+}
+
+/* ABOUT SECTION */
+
+  #About {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: center;
+    min-height: 100vh;
+    /* Deja espacio abajo para que respiren "Software / tools:" y los logos del fondo */
+    padding: 4rem 8% 240px 8%;
+    /* Encuadra la parte izquierda de la imagen (cielo azul + logos abajo) sin mostrar al personaje */
+    background: linear-gradient(rgba(0, 0, 0, 0),rgba(0, 0, 0, 0)), url('../assets/img/pantallas/Tableta.png');
+    background-size: cover;
+    background-position: center;
+  }
+
+  #About h1 {
+    padding-bottom: 2px;
+    margin-bottom: 4rem;
+    min-height: 15vh;
+    font-size: 9rem;
+    text-align: center;
+  }
+
+  #About h2 {
+    padding-top: 0;
+    margin-bottom: 5rem;
+    font-size: 33px;
+    text-align: center;
+  }
+
+  #About h3 {
+    margin-top: 10rem;
+    margin-bottom: 2.5rem;
+    font-size: 2.3rem;
+    letter-spacing: 1px;
+    text-align: center;
+  }
+
+  #About p {
+    margin-top: 2rem;
+    margin-bottom: 0;
+    padding: 0;
+    font-size: 2.5rem;
+    line-height: 1.4;
+    text-align: center;
+  }
+
+  
+/* PORTAFOLIO 2D SECTION */
+
+.portafolio-titulo {
+    padding-top: 37rem;
+}
+
+#Portafolio2D img {
+    display: block;
+    width: 80%;
+    height: auto;
+    margin: 0 auto 20px auto;
+    border-radius: 30px;
+}
+
+/* PORTAFOLIO 2D SECTION */
+
+
+#character-design h1{
+    font-size: 90px;
+}
+
+#character-design img {
+    display: block;
+    width: 85%;
+    height: auto;
+    margin: 0 auto 20px auto;
+    border-radius: 30px;
+}
+
+/* PORTAFOLIO 3D SECTION */
+
+.portafolio3d-titulo {
+    padding-top: 50rem;
+}
+
+#Portafolio3D img {
+    display: block;
+    width: 85%;
+    height: auto;
+    margin: 0 auto 20px auto;
+    border-radius: 30px;
+}
+
+/* LOGO SECTION */
+
+#logosPortafolio img {
+    display: block;
+    width: 85%;
+    height: auto;
+    margin: 0 auto 20px auto;
+    border-radius: 30px;
+}
+
+/* FOTOS SECTION */
+
+#FotosPortafolio img {
+    display: block;
+    width: 85%;
+    height: auto;
+    margin: 0 auto 20px auto;
+    border-radius: 30px;
+}
+
+/* SERVICES SECTION */
+
+#Service h1{
+    padding-top: 37rem;
+}
+
+#Service img {
+    display: block;
+    width: 80%;
+    height: auto;
+    margin: 0 auto 20px auto;
+    border-radius: 30px;
+}
+
+}
+@media screen and (max-width: 480px){
+
+/* PORTADA SECTION */
+
+.SecciónPrincipal {
+    width: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0),rgba(0, 0, 0, 0)), url('../assets/img/pantallas/Cel1.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 0 2rem;
+    min-height: 120vh;
+}   
+.Subtitulo1{
+    flex-direction: column;
+    padding: 5rem;
+    text-align: center;
+    padding-bottom: 2px;
+    margin-bottom: auto;
+
+}
+
+.Titulo1{
+    padding-bottom: 2px;
+    margin-bottom: 1rem;
+    min-height: 15vh;
+    font-size: 8rem;
+    text-align: center;
+}
+
+.slogan{
+    flex-direction: column;
+    padding: 0;
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 3rem;
+    margin-top: 2rem;
+}
+
+.nav-links{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    padding-bottom: 24rem;
+}
+
+.menulista a{
+    font-size: 40px;
+}
+
+
+/* SUBMENU SECTION */
+
+.Sub-Titulo1{
+    flex-direction: column;
+    padding-top: 8rem;
+    padding-left: 1.5rem;
+    text-align: center;
+    font-size: 80px;
+}
+
+.Subnav-links{
+    flex-direction: column;
+    padding: 5rem;
+    text-align: center;
+    font-size: 25px;
+}
+
+.Submenu-lista{
+    display: flex;
+    flex-direction: column; /* hará que este la columna hacia abajo */
+    gap: 15px; /* Genera espacios en cada elemento*/
+    padding: 0 1rem;
+    padding-bottom: 15rem;
+}
+
+
+/* SOBRE MI SECTION */
+
+#About{
+    width: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0),rgba(0, 0, 0, 0)), url('../assets/img/pantallas/Cel2.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 0 2rem;
+    min-height: 120vh;
+}
+
+#About h1{
+    padding-bottom: 2px;
+    min-height: 15vh;
+    font-size: 100px;
+    text-align: center;
+    background-position: top left;
+}
+
+#About h2{
+    padding-top: 0;
+    margin-bottom: 0;
+    font-size: 20px;
+    text-align: center;
+}
+
+#About p{
+    margin-top: 4rem;
+    margin-bottom: 0;
+    padding: 0;
+    font-size: 1.6rem;
+    line-height: 1.4;
+    text-align: center;
+}
+
+#About h3{
+    margin-top: 5rem;
+    margin-bottom: 2.5rem;
+    font-size: 24px;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+/* SECCIÓN DE PORTADA DE PORTAFOLIO */
+
+.portafolio-titulo{
+    font-size: 75px;
+    padding-top: 20rem;
+}
+
+#portada p,
+.portfolio-cover p{
+    padding-top: 1rem;
+}
+
+/* SECCCIÓN DE PORTAFOLIO */
+
+#Portafolio{
+    font-size: 40px;
+    display:flex;
+    flex-direction: column;
+}
+
+.Portafolio-grid img{
+    display: block;
+    width: 100%;
+    max-width: 350px; /* Para que no crezca de más en el celular */
+    height: auto;
+    margin: 0 auto 10px auto;
+}
+
+#Portafolio2D h2{
+    font-size: 55px;
+    font-style: italic;
+    padding: 1.5rem 1rem 1rem;
+}
+
+#Portafolio2D h4{
+    min-height: 5vh;
+    padding-top: 1rem;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 25px;
+}
+
+
+.Descripción1{
+    font-size: 12px !important;
+    text-align: center;
+    width: 100%; /* Ocupa todo el ancho para que el texto baje de línea solo */
+    padding: 0 10px;
+    box-sizing: border-box;
+    word-wrap: break-word; /* Evita que palabras largas corten el diseño */
+}
+
+#Portafolio2D img {
+    display: block;
+    width: 80%;
+    height: auto;
+    margin: 0 auto 20px auto;
+    border-radius: 30px;
+}
+
+#Portafolio2D p {
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 25px;
+    font-optical-sizing: auto;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 0px;
+    padding: 1rem 2rem 3rem 2rem;
+}
+
+/* CHARACTER DESIGN MOBILE */
+
+#character-design h4 {
+    min-height: 5vh;
+    padding-top: 0rem;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 50px;
+}
+
+#character-design h1{
+    font-size: 55px;
+    padding-top: 25rem;
+}
+
+#character-design img {
+    display: block;
+    width: 75%;
+    height: auto;
+    margin: 0 auto 20px auto;
+    border-radius: 30px;
+}
+
+#character-design .Character-Desing,
+.character-design-layout .Character-Desing{
+    font-size: 45px;
+    padding: 3rem 1rem 2rem;
+}
+
+#character-design .Character-grid,
+.character-design-layout .Character-grid{
+    max-width: 400px;
+    align-items: center;
+    padding: 0 1.5rem 4rem;
+}
+
+#character-design .Character-card img,
+.character-design-layout .Character-card img{
+    display: block;
+    width: 95%;
+    height: auto;
+    margin: 0 auto 20px auto;
+    border-radius: 30px;
+}
+
+#character-design .Character-card h4,
+.character-design-layout .Character-card h4{
+    min-height: auto;
+    font-size: 25px;
+}
+
+
+#character-design .Character-card p,
+.character-design-layout .Character-card p{
+    font-size: 12px;
+    padding: 1rem 0.5rem 2rem;
+}
+
+/* PROPS SECTION */
+
+#Props h1{
+    font-size: 65px;
+    padding-top: 20rem;
+}
+
+/* PORTAFOLIO 3D SECCIÓN */
+.portafolio3d-titulo{
+    font-size: 77px;
+    padding-top: 30rem;
+}
+
+
+.Portafolio3d-grid img {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    margin: 0 auto 10px auto;
+}
+#Portafolio3D img{
+    width: 90%;
+}
+
+#Portafolio3D h4 {
+    min-height: 5vh;
+    padding-top: 1rem;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 25px;
+}
+
+#Portafolio3D h2 {
+    font-size: 55px;
+    font-style: italic;
+    padding: 1.5rem 1rem 1rem;
+}
+
+#Portafolio3D p {
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 25px;
+    font-optical-sizing: auto;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 0px;
+    padding: 1rem 2rem 3rem 2rem;
+}
+
+/* PORTAFOLIO LOGO */
+
+#logosPortafolio h2{
+    font-size: 55px;
+    font-style: italic;
+    padding: 1.5rem 1rem 1rem;
+}
+
+#logosPortafolio h4{
+    min-height: 5vh;
+    padding-top: 0rem;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 25px; 
+}
+
+#logosPortafolio img {
+    display: block;
+    width: 80%;
+    height: auto;
+    margin: 0 auto 20px auto;
+    border-radius: 30px;
+}
+
+#logosPortafolio p {
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 25px;
+    font-optical-sizing: auto;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 0px;
+    padding: 0rem 2rem 3rem 2rem;
+}
+
+/* PUBLICIDAD PORTADA SECCIÓN */
+
+.publicidad-titulo{
+    font-size: 70px;
+    padding-top: 21rem;
+}
+
+#Portafolio-Audiovisual h2 {
+    font-size: 45px;
+    font-style: italic;
+    padding: 2rem 1rem 1rem;
+}
+
+#Portafolio-Audiovisual h4 {
+    min-height: 3vh;
+    padding-top: 1rem;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 24px;
+}
+
+/* FOTOGRAFIA SECTION */
+
+#FotosPortafolio h1{
+    font-size: 75px;
+    padding-top: 25rem;
+}
+
+#FotosPortafolio h2{
+    font-size: 50px;
+    font-style: italic;
+    padding: 1.5rem 1rem 1rem;
+}
+
+#FotosPortafolio h4{
+    min-height: 3vh;
+    padding-top: 0rem;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 25px; 
+}
+
+#FotosPortafolio img {
+    display: block;
+    width: 85%;
+    height: auto;
+    margin: 0 auto 20px auto;
+    border-radius: 30px;
+}
+
+#FotosPortafolio p {
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 25px;
+    font-optical-sizing: auto;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 0px;
+    padding: 0.5rem 2rem 3rem 2rem;
+}
+
+/* PUBLICIDAD SECTION */
+
+.Edit1{ /* es el estilo que tendrá el contenedor del video*/
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.Edit1 video{ /* Permite adaptar el video */
+    width: 100% !important;
+    max-width: 350px !important;  /* Ajusta el valor del tamaño del celular */
+    height: auto !important;       /* Obliga al video a conservar su proporción original sin cortarse */
+    display: block;
+    margin: 0 auto 10px auto;
+    border-radius: 8px;
+}
+
+
+
+/* Comissions sections */
+
+#Service{
+    display:flex;
+    flex-direction: column;  
+}
+
+#Service img{
+    display: block;
+    width: 100%;
+    max-width: 350px; /* Para que no crezca de más en el celular */
+    height: auto;
+    margin: 0 auto 10px auto;
+}
+
+#Service h1{
+    font-size: 115px;
+    padding-top: 20rem;
+}
+
+#Service h2 {
+    font-size: 50px;
+    font-style: italic;
+    padding-top: 2rem;
+    padding-bottom: 1rem;
+}
+
+/* MIS DATOS SECCIÓNS */
+
+#datos{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.Datos-card h4{
+    padding-bottom: 2rem;
+}
+
+#contacto form{
+    width: 100%;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+/* RETURN MENU */
+
+#return-menu,
+.return-menu{
+    padding-top: 3rem;
+    padding-bottom: 1rem;
+}
+
+#return-menu, .return-menu {
+    background-color: #000000;
+    justify-content: space-around;
+    align-items: center;
+    display: flex;
+    padding: 5rem 2rem 0rem 0rem;
+}
+
+.return{
+    display: flex;
+    flex-direction: column; /* Pone las tarjetas una debajo de otra */
+    align-items: center;    /* Las centra horizontalmente */
+    gap: 20px;              /* Espacio uniforme entre tarjeta y tarjeta */
+    width: 100%;
+}
+
+#return-menu a,
+.return-menu a{
+    padding-bottom: 2rem;
+}
+
+footer p{
+    padding-top: 0rem;
+    padding-bottom: 10rem;
+}
+
+}
+
+
+

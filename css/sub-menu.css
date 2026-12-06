@@ -1,0 +1,308 @@
+.submenu-page {
+    --portfolio-paper: #f0eee9;
+    --portfolio-muted: #a7a29b;
+    --portfolio-accent: #ff6666;
+    min-height: 100vh;
+    background: #101d3c;
+    color: var(--portfolio-paper);
+}
+
+.portfolio-work {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    padding: clamp(4rem, 12vh, 7rem) 0 1.25rem;
+    background:
+        linear-gradient(110deg, rgba(7, 13, 34, .82), rgba(17, 38, 82, .35)),
+        url("../assets/img/BG.png") center / cover no-repeat;
+}
+
+.portfolio-section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0 clamp(1.25rem, 4.2vw, 5rem) 2rem;
+}
+
+.portfolio-eyebrow,
+.portfolio-drag-hint,
+.portfolio-gallery-footer {
+    font-family: "JetBrains Mono", monospace;
+    font-size: .7rem;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+}
+
+.portfolio-eyebrow {
+    margin-bottom: .65rem;
+    color: var(--portfolio-accent);
+}
+
+.portfolio-section-heading h1 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: clamp(3.5rem, 7vw, 7rem);
+    font-weight: 400;
+    letter-spacing: -.02em;
+    line-height: .9;
+    text-transform: uppercase;
+}
+
+.portfolio-section-heading h1 span {
+    color: var(--portfolio-accent);
+}
+
+.portfolio-drag-hint {
+    margin-bottom: .4rem;
+    color: var(--portfolio-muted);
+    white-space: nowrap;
+}
+
+.portfolio-drag-hint span {
+    padding: 0 .45rem;
+    color: var(--portfolio-accent);
+}
+
+.portfolio-gallery {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    padding: 0 clamp(1.25rem, 4.2vw, 5rem) 1.5rem;
+    cursor: grab;
+    scrollbar-color: #69665f transparent;
+    scrollbar-width: thin;
+    scroll-snap-type: x mandatory;
+}
+
+.portfolio-gallery.is-dragging {
+    cursor: grabbing;
+    scroll-snap-type: none;
+    user-select: none;
+}
+
+.portfolio-card {
+    flex: 0 0 clamp(16rem, 21.3vw, 25rem);
+    color: inherit;
+    text-decoration: none;
+    scroll-snap-align: start;
+}
+
+.portfolio-card__image {
+    position: relative;
+    height: clamp(17rem, 54vh, 29rem);
+    overflow: hidden;
+    background: #262522;
+    border-radius: 10px;
+}
+
+.portfolio-card__image::after {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, .35), transparent 30%, transparent 65%, rgba(0, 0, 0, .18));
+    content: "";
+    pointer-events: none;
+}
+
+.portfolio-card__image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .55s cubic-bezier(.2, .7, .2, 1);
+}
+
+.portfolio-card__image:hover,
+.portfolio-card__image:focus-visible {
+    background-color: #f0e9e9;
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px #e63950;
+    border-radius: 10px;
+}
+
+.portfolio-card__image{
+    transition: color .25s ease, transform .25s ease;
+}
+
+.portfolio-card:hover .portfolio-card__image img,
+.portfolio-card:focus-visible .portfolio-card__image img {
+    transform: scale(1.04);
+}
+
+.portfolio-card__number,
+.portfolio-card__arrow {
+    position: absolute;
+    z-index: 1;
+    top: 1rem;
+}
+
+.portfolio-card__number {
+    left: 1rem;
+    color: white;
+    font-family: "JetBrains Mono", monospace;
+    font-size: .7rem;
+}
+
+.portfolio-card__arrow {
+    right: 1rem;
+    display: grid;
+    width: 2.3rem;
+    height: 2.3rem;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--portfolio-accent);
+    color: #10100f;
+    opacity: 0;
+    transform: translate(-4px, 4px);
+    transition: opacity .2s ease, transform .2s ease;
+}
+
+.portfolio-card:hover .portfolio-card__arrow,
+.portfolio-card:focus-visible .portfolio-card__arrow {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+.portfolio-card__caption {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: .7rem;
+    padding-top: .9rem;
+}
+
+.portfolio-card__caption h2 {
+    font-family: "Oswald", sans-serif;
+    font-size: clamp(1rem, 1.5vw, 1.3rem);
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.portfolio-card__caption span {
+    color: var(--portfolio-muted);
+    font-family: "JetBrains Mono", monospace;
+    font-size: .6rem;
+    text-align: right;
+}
+
+.portfolio-gallery-footer {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem clamp(1.25rem, 4.2vw, 5rem) 0;
+    color: var(--portfolio-muted);
+    font-size: .62rem;
+}
+
+.portfolio-return {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .45rem;
+    color: #94a3b8;
+    font-family: "Economica", sans-serif;
+    font-size: .95rem;
+    font-style: italic;
+    font-variant: small-caps;
+    text-decoration: none;
+    transition: color .2s ease;
+}
+
+.portfolio-return i {
+    font-size: 2.5rem;
+    transition: transform .2s ease;
+}
+
+.portfolio-return:hover i,
+.portfolio-return:focus-visible i {
+    transform: translateY(-4px);
+}
+
+.portfolio-return:hover {
+    color: var(--portfolio-paper);
+}
+
+.portfolio-return-section {
+    display: grid;
+    min-height: 7rem;
+    place-items: center;
+    padding: 2rem;
+    background: #000;
+}
+
+.submenu-page :focus-visible {
+    outline: 2px solid var(--portfolio-accent);
+    outline-offset: 4px;
+}
+
+@media (max-width: 650px) {
+    .portfolio-work {
+        min-height: 100vh;
+        padding-top: 4rem;
+    }
+
+    .portfolio-section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .portfolio-drag-hint {
+        margin: 0;
+    }
+
+    .portfolio-card {
+        flex-basis: min(78vw, 20rem);
+    }
+
+    .portfolio-card__image {
+        height: 65vw;
+        max-height: 25rem;
+    }
+
+    .portfolio-card__caption {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: .25rem;
+    }
+
+    .portfolio-card__caption span {
+        text-align: left;
+    }
+
+    .portfolio-gallery-footer {
+        flex-direction: column;
+    }
+
+    .portfolio-return {
+        align-self: center;
+    }
+
+    .portfolio-return-section {
+        min-height: 12rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .submenu-page *,
+    .submenu-page *::before,
+    .submenu-page *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+.submenu-page > footer {
+    padding: 1.5rem;
+    background: #000;
+    color: #757779d4;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 22px;
+    font-style: italic;
+    font-variant: small-caps;
+}
+
+.submenu-page > footer p {
+    padding: 0;
+}

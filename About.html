@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Art of Mr.Coco</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Economica:ital,wght@0,400;0,700;1,400;1,700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="assets/img/Icon.png" />
+</head>
+
+<body>  
+
+  <div class="loader2" aria-label="Loading">
+    <div class="loader__bar"></div>
+    <div class="loader__count"><span class="loader__num">0</span>%</div>
+    <div class="loader__word">THE ART OF MR. COCO</div>
+  </div>
+
+  <main>
+
+<!------------------------- SECCION DE SOBRE MI ---------------------------->
+
+    <section id="About">
+        <h1 class="animate__animated animate__backInLeft animate__slow">ABOUT ME</h1> <!-- Animación #5-->
+        <h2 class="animate__animated animate__backInLeft animate__delay-1s">Specialization in Commercial Content Production</h2> 
+        <p class="animate__animated animate__backInUp animate__delay-2s" >Hello, I am Mr.Coco, and I am a Digital Animation and Visual Effects Engineer from the Instituto Tecnológico Superior de Progreso. 
+            I have experience and knowledge in character design, illustration, 3D modeling, texturing, and materials.</p> <!-- Animación #6-->
+        <h3 class="animate__animated animate__backInLeft animate__delay-3s">Software / tools: </h3> <!-- Animación #7-->
+    </section>
+
+
+    <Section id="return-menu">
+        <div class="return animate__animated animate__zoomIn animate__delay-5s">
+            <a href="Menu.html">
+                <i class="fa-solid fa-house" aria-hidden="true"></i>
+                <span>Return to the menu</span>
+            </a>
+        </div>
+
+        <div class="return animate__animated animate__zoomIn animate__delay-5s">
+            <a href="sub-menu.html">
+                <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+                <span>Return to Portfolio Sections</span>
+            </a>
+        </div>
+
+    </Section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 The Art of Mr.Coco. All rights reserved.</p>
+  </footer>
+
+  <!-- Librería GSAP + Tu archivo de scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="js/script.js"></script>
+
+  <script type="module">
+    import { CustomCursor } from "https://esm.sh/mouse-animations";
+
+    const customCursor = new CustomCursor({
+    innerSize: 12,
+    outerSize: 40,
+    innerColor: '#25f4d1',
+    outerColor: 'rgba(26,182,213,0.30)',
+    smoothness: 0.45,
+      
+    });
+  </script>
+  
+</body>
+</html>
